@@ -1,0 +1,16 @@
+{
+  "name": "acer/lab5_mvc",
+  "autoload": {
+    "psr-4": {
+      "Acer\\Lab5Mvc\\": "src/"
+    }
+  },
+  "require": {
+    "fakerphp/faker": "^1.24"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}
